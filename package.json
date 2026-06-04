@@ -1,0 +1,30 @@
+{
+  "name": "version1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "qatest": "cucumber-js ./tests/featurefile/flowsource.feature",
+    "report": "node reporter.js",
+    "cucumber": "cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^22.1.0",
+    "allure-cucumberjs": "^3.0.0-beta.9",
+    "allure-playwright": "^3.0.0-beta.9",
+    "chai": "^5.1.1",
+    "cucumber": "^6.0.7",
+    "mocha": "^10.7.0",
+    "multiple-cucumber-html-reporter": "^3.7.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.730.0",
+    "playwright": "^1.49.1"
+  }
+}
